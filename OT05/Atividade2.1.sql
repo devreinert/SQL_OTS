@@ -1,0 +1,1 @@
+select * from vw_vendas_por_dia;

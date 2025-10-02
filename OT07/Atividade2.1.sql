@@ -1,0 +1,1 @@
+call sp_reajuste_precos (10);
